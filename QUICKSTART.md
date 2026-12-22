@@ -84,7 +84,7 @@ For testing waiter/cashier/owner features:
 
 ```bash
 cd backend
-pnpm run staff
+npm run staff
 ```
 
 This creates default accounts:
@@ -96,7 +96,7 @@ This creates default accounts:
 
 ```bash
 cd backend
-pnpm run seed
+npm run seed
 ```
 
 This adds sample menu items and categories.
@@ -181,7 +181,7 @@ PORT=3000
 ### "Backend won't start"
 ```bash
 cd backend
-pnpm run test:connection  # Test MongoDB first
+npm run test:connection  # Test MongoDB first
 ```
 
 ### "Can't connect to frontend"
@@ -226,7 +226,7 @@ Check that both servers are running:
 
 1. Check terminal outputs for error messages
 2. Review [CONNECTION-GUIDE.md](./CONNECTION-GUIDE.md)
-3. Test connection: `cd backend && pnpm run test:connection`
+3. Test connection: `cd backend && npm run test:connection`
 4. Check MongoDB Atlas dashboard for database status
 
 ---

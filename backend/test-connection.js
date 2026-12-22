@@ -48,8 +48,8 @@ try {
   console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n');
   
   console.log('Next steps:');
-  console.log('1. Start backend: pnpm start');
-  console.log('2. Start frontend: cd .. && pnpm dev');
+  console.log('1. Start backend: npm run dev');
+  console.log('2. Start frontend: cd .. && npm run dev');
   console.log('3. Open browser: http://localhost:8443\n');
   
 } catch (error) {
