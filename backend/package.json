@@ -6,7 +6,8 @@
     "start": "node --env-file-if-exists=.env server.js",
     "staff": "node --env-file-if-exists=.env staff.js",
     "test": "node --test",
-    "seed": "node --env-file-if-exists=.env seed.js"
+    "seed": "node --env-file-if-exists=.env seed.js",
+    "test:connection": "node --env-file-if-exists=.env test-connection.js"
   },
   "dependencies": {
     "argon2": "^0.45.3",
