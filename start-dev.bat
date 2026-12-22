@@ -1,6 +1,6 @@
 @echo off
 REM MWU BCE Restaurant - Development Startup Script (Windows)
-REM This script starts both backend and frontend servers
+REM This script installs dependencies and starts both servers
 
 echo.
 echo 🚀 Starting MWU BCE Restaurant Development Servers...
@@ -14,34 +14,42 @@ if not exist "backend\.env" (
     exit /b 1
 )
 
-echo 📦 Checking dependencies...
+echo 📦 Installing dependencies...
+echo.
 
-REM Check backend dependencies
-if not exist "backend\node_modules" (
-    echo Installing backend dependencies...
-    cd backend
-    call pnpm install
+REM Install backend dependencies
+echo [1/2] Installing backend dependencies...
+cd backend
+call npm install
+if %errorlevel% neq 0 (
+    echo ❌ Failed to install backend dependencies
     cd ..
+    pause
+    exit /b 1
 )
+cd ..
 
-REM Check frontend dependencies
-if not exist "node_modules" (
-    echo Installing frontend dependencies...
-    call pnpm install
+REM Install frontend dependencies
+echo [2/2] Installing frontend dependencies...
+call npm install
+if %errorlevel% neq 0 (
+    echo ❌ Failed to install frontend dependencies
+    pause
+    exit /b 1
 )
 
 echo.
-echo ✅ Dependencies ready!
+echo ✅ Dependencies installed!
 echo.
 
 echo 🔧 Starting backend server on http://127.0.0.1:3000...
-start "MWU Backend Server" cmd /k "cd backend && pnpm start"
+start "MWU Backend Server" cmd /k "cd backend && npm run dev"
 
 REM Wait a moment for backend to start
-timeout /t 2 /nobreak >nul
+timeout /t 3 /nobreak >nul
 
 echo 🎨 Starting frontend server on http://localhost:8443...
-start "MWU Frontend Server" cmd /k "pnpm dev"
+start "MWU Frontend Server" cmd /k "npm run dev"
 
 echo.
 echo ✅ Servers started!

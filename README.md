@@ -6,7 +6,7 @@ A full-stack restaurant management system built with React, Express, and MongoDB
 
 ### Prerequisites
 - Node.js 18+ installed
-- pnpm (or npm) installed
+- npm (comes with Node.js)
 - Internet connection (for MongoDB Atlas)
 
 ### Installation & Setup
@@ -19,11 +19,11 @@ A full-stack restaurant management system built with React, Express, and MongoDB
 2. **Install dependencies**
    ```bash
    # Install frontend dependencies
-   pnpm install
+   npm install
    
    # Install backend dependencies
    cd backend
-   pnpm install
+   npm install
    cd ..
    ```
 
@@ -50,12 +50,12 @@ A full-stack restaurant management system built with React, Express, and MongoDB
    Terminal 1 - Backend:
    ```bash
    cd backend
-   pnpm start
+   npm run dev
    ```
    
    Terminal 2 - Frontend:
    ```bash
-   pnpm dev
+   npm run dev
    ```
 
 5. **Access the Application**
@@ -199,16 +199,16 @@ mwu-bce-restaurant2/
 
 ```bash
 # Frontend
-pnpm dev           # Start dev server
-pnpm build         # Build for production
-pnpm preview       # Preview production build
+npm run dev        # Start dev server
+npm run build      # Build for production
+npm run preview    # Preview production build
 
 # Backend
 cd backend
-pnpm start         # Start backend server
-pnpm run seed      # Seed database
-pnpm run staff     # Create staff accounts
-pnpm test          # Run tests
+npm run dev        # Start backend server
+npm run seed       # Seed database
+npm run staff      # Create staff accounts
+npm test           # Run tests
 ```
 
 ## 🐛 Troubleshooting

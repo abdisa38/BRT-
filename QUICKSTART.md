@@ -35,14 +35,14 @@ This will:
 **Terminal 1** - Backend:
 ```bash
 cd backend
-pnpm install  # Only needed first time
-pnpm start
+npm install  # Only needed first time
+npm run dev
 ```
 
 **Terminal 2** - Frontend:
 ```bash
-pnpm install  # Only needed first time
-pnpm dev
+npm install  # Only needed first time
+npm run dev
 ```
 
 **Access your app**: http://localhost:8443
@@ -55,7 +55,7 @@ Before starting the servers, test if MongoDB is connected:
 
 ```bash
 cd backend
-pnpm run test:connection
+npm run test:connection
 ```
 
 Should show:

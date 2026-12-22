@@ -8,8 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "format": "oxfmt",
-    "start:backend": "cd backend && pnpm start",
-    "start:all": "concurrently \"pnpm start:backend\" \"pnpm dev\" --names \"backend,frontend\" --prefix-colors \"blue,green\""
+    "start:backend": "cd backend && npm run dev",
+    "start:all": "npm run start:backend & npm run dev"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",

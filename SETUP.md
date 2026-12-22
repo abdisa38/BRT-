@@ -30,16 +30,12 @@ mwu-bce-restaurant2/
 #### Backend Dependencies
 ```bash
 cd backend
-pnpm install
-# or
 npm install
 ```
 
 #### Frontend Dependencies
 ```bash
 cd ..
-pnpm install
-# or
 npm install
 ```
 
@@ -70,8 +66,6 @@ To seed the database with initial data:
 
 ```bash
 cd backend
-pnpm run seed
-# or
 npm run seed
 ```
 
@@ -82,9 +76,7 @@ You need to run both the backend and frontend servers:
 #### Terminal 1 - Start Backend Server
 ```bash
 cd backend
-pnpm start
-# or
-npm start
+npm run dev
 ```
 
 The backend will start on `http://127.0.0.1:3000`
@@ -92,8 +84,6 @@ The backend will start on `http://127.0.0.1:3000`
 #### Terminal 2 - Start Frontend Development Server
 ```bash
 # From the root directory
-pnpm dev
-# or
 npm run dev
 ```
 
@@ -181,17 +171,19 @@ The application supports different user roles:
 ### Backend
 ```bash
 cd backend
-pnpm start          # Start the server
-pnpm run staff      # Create staff accounts
-pnpm run seed       # Seed database with initial data
-pnpm test           # Run tests
+npm run dev          # Start the server (alias for start)
+npm start            # Start the server
+npm run staff        # Create staff accounts
+npm run seed         # Seed database with initial data
+npm test             # Run tests
+npm run test:connection  # Test MongoDB connection
 ```
 
 ### Frontend
 ```bash
-pnpm dev            # Start development server
-pnpm build          # Build for production
-pnpm preview        # Preview production build
+npm run dev          # Start development server
+npm run build        # Build for production
+npm run preview      # Preview production build
 ```
 
 ## Production Deployment
@@ -200,7 +192,7 @@ For production deployment:
 
 1. Update `backend/.env` with production MongoDB URI
 2. Set `APP_ORIGIN` to your production frontend URL
-3. Build frontend: `pnpm build`
+3. Build frontend: `npm run build`
 4. The built files will be in `dist/` directory
 5. Backend serves the built frontend automatically
 
