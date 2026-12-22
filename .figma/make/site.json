@@ -1,0 +1,14 @@
+{
+  "description": "A digital restaurant ordering system for MWU BCE staff and teachers, with QR-code menus, prepaid orders, and dashboards for owners, cashiers, and waiters.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "MWU BCE · Staff Restaurant",
+  "icons": {
+    "icon": "/logo.webp"
+  }
+}

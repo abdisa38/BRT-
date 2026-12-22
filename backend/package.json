@@ -1,0 +1,24 @@
+{
+  "name": "mwu-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "staff": "node --env-file-if-exists=.env staff.js",
+    "test": "node --test",
+    "seed": "node --env-file-if-exists=.env seed.js"
+  },
+  "dependencies": {
+    "argon2": "^0.45.3",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "mongodb": "^6.22.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^10.4.3",
+    "supertest": "^7.3.2"
+  }
+}
