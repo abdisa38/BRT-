@@ -3,12 +3,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --env-file-if-exists=.env server.js",
-    "start": "node --env-file-if-exists=.env server.js",
-    "staff": "node --env-file-if-exists=.env staff.js",
+    "dev": "node --import ./load-env.js server.js",
+    "start": "node --import ./load-env.js server.js",
+    "staff": "node --import ./load-env.js staff.js",
     "test": "node --test",
-    "seed": "node --env-file-if-exists=.env seed.js",
-    "test:connection": "node --env-file-if-exists=.env test-connection.js"
+    "seed": "node --import ./load-env.js seed.js",
+    "test:connection": "node --import ./load-env.js test-connection.js"
   },
   "dependencies": {
     "argon2": "^0.45.3",
